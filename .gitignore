@@ -28,3 +28,10 @@ kenya_weather_dbt/target/
 kenya_weather_dbt/dbt_packages/
 kenya_weather_dbt/logs/
 logs/
+
+# Airflow generated files
+airflow/logs/
+airflow/config/dbt/.user.yml
+
+# Airflow authentication credentials
+airflow/config/auth/
